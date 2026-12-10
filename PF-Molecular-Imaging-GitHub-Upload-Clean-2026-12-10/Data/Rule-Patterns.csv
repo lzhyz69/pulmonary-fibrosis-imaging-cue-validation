@@ -1,0 +1,82 @@
+﻿Dictionary,Label,Order,Pattern
+TARGET_TERMS,FDG/metabolism,1,\bfdg\b
+TARGET_TERMS,FDG/metabolism,2,fluorodeoxyglucose
+TARGET_TERMS,FDG/metabolism,3,metabolic uptake
+TARGET_TERMS,FDG/metabolism,4,glucose metabolism
+TARGET_TERMS,FAP/FAPI,1,\bfapi\b
+TARGET_TERMS,FAP/FAPI,2,fibroblast activation protein
+TARGET_TERMS,FAP/FAPI,3,fap[- ]?target
+TARGET_TERMS,FAP/FAPI,4,fibroblast activation
+TARGET_TERMS,Collagen/matrix,1,collagen
+TARGET_TERMS,Collagen/matrix,2,extracellular matrix
+TARGET_TERMS,Collagen/matrix,3,matrix remodeling
+TARGET_TERMS,Collagen/matrix,4,collagen hybridizing
+TARGET_TERMS,alpha-v-beta-6,1,αvβ6
+TARGET_TERMS,alpha-v-beta-6,2,avb6
+TARGET_TERMS,alpha-v-beta-6,3,alpha[- ]?v[- ]?beta[- ]?6
+TARGET_TERMS,alpha-v-beta-6,4,integrin.*beta[- ]?6
+TARGET_TERMS,CCR2/immune-cell,1,\bccr2\b
+TARGET_TERMS,CCR2/immune-cell,2,\bccl2\b
+TARGET_TERMS,CCR2/immune-cell,3,macrophage
+TARGET_TERMS,CCR2/immune-cell,4,monocyte
+TARGET_TERMS,CCR2/immune-cell,5,immune[- ]cell
+TARGET_TERMS,Other molecular target,1,molecular imaging
+TARGET_TERMS,Other molecular target,2,targeted imaging
+TARGET_TERMS,Other molecular target,3,radiotracer
+TARGET_TERMS,Other molecular target,4,radiopharmaceutical
+TARGET_TERMS,Other molecular target,5,receptor
+TARGET_TERMS,Other molecular target,6,integrin
+STRICT_TARGET_TERMS,FDG/metabolism,1,\bfdg\b
+STRICT_TARGET_TERMS,FDG/metabolism,2,fluorodeoxyglucose
+STRICT_TARGET_TERMS,FAP/FAPI,1,\bfapi\b
+STRICT_TARGET_TERMS,FAP/FAPI,2,fibroblast activation protein
+STRICT_TARGET_TERMS,Collagen/matrix,1,collagen
+STRICT_TARGET_TERMS,Collagen/matrix,2,collagen hybridizing
+STRICT_TARGET_TERMS,alpha-v-beta-6,1,αvβ6
+STRICT_TARGET_TERMS,alpha-v-beta-6,2,avb6
+STRICT_TARGET_TERMS,alpha-v-beta-6,3,alpha[- ]?v[- ]?beta[- ]?6
+STRICT_TARGET_TERMS,CCR2/immune-cell,1,\bccr2\b
+STRICT_TARGET_TERMS,CCR2/immune-cell,2,\bccl2\b
+PLATFORM_TERMS,PET,1,\bpet\b
+PLATFORM_TERMS,PET,2,positron emission
+PLATFORM_TERMS,SPECT,1,\bspect\b
+PLATFORM_TERMS,SPECT,2,single[- ]photon
+PLATFORM_TERMS,MRI,1,\bmri\b
+PLATFORM_TERMS,MRI,2,magnetic resonance
+PLATFORM_TERMS,Optical/fluorescence,1,fluorescence
+PLATFORM_TERMS,Optical/fluorescence,2,optical molecular imaging
+PLATFORM_TERMS,CT/hybrid,1,\bct\b
+PLATFORM_TERMS,CT/hybrid,2,computed tomography
+PLATFORM_TERMS,CT/hybrid,3,pet/ct
+PLATFORM_TERMS,CT/hybrid,4,spect/ct
+CLAIM_TERMS,Signal/feasibility,1,feasibility
+CLAIM_TERMS,Signal/feasibility,2,uptake
+CLAIM_TERMS,Signal/feasibility,3,visuali[sz]
+CLAIM_TERMS,Signal/feasibility,4,detect
+CLAIM_TERMS,Signal/feasibility,5,distribution
+CLAIM_TERMS,Target attribution/validation,1,target validation
+CLAIM_TERMS,Target attribution/validation,2,biodistribution
+CLAIM_TERMS,Target attribution/validation,3,blocking
+CLAIM_TERMS,Target attribution/validation,4,competition
+CLAIM_TERMS,Target attribution/validation,5,histolog
+CLAIM_TERMS,Target attribution/validation,6,immunohistochem
+CLAIM_TERMS,Target attribution/validation,7,target expression
+CLAIM_TERMS,Pharmacodynamic modulation,1,target engagement
+CLAIM_TERMS,Pharmacodynamic modulation,2,occupancy
+CLAIM_TERMS,Pharmacodynamic modulation,3,pharmacodynamic
+CLAIM_TERMS,Pharmacodynamic modulation,4,receptor occupancy
+CLAIM_TERMS,Treatment response/monitoring,1,treatment response
+CLAIM_TERMS,Treatment response/monitoring,2,therapeutic monitoring
+CLAIM_TERMS,Treatment response/monitoring,3,monitoring.*treatment
+CLAIM_TERMS,Treatment response/monitoring,4,response.*treatment
+CLAIM_TERMS,Treatment response/monitoring,5,anti[- ]fibrotic
+CLAIM_TERMS,Prognostic/clinical association,1,prognos
+CLAIM_TERMS,Prognostic/clinical association,2,survival
+CLAIM_TERMS,Prognostic/clinical association,3,progression
+CLAIM_TERMS,Prognostic/clinical association,4,pulmonary function
+CLAIM_TERMS,Prognostic/clinical association,5,lung function
+CLAIM_TERMS,Prognostic/clinical association,6,clinical outcome
+CLAIM_TERMS,Clinical utility/decision impact,1,clinical utility
+CLAIM_TERMS,Clinical utility/decision impact,2,decision impact
+CLAIM_TERMS,Clinical utility/decision impact,3,management change
+CLAIM_TERMS,Clinical utility/decision impact,4,patient management

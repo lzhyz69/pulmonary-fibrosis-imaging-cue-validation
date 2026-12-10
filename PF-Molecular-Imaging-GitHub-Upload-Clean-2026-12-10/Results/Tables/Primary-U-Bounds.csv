@@ -1,0 +1,7 @@
+﻿Field,Candidate-N,Observed-Positive-N,Reference-U-N,U-Prediction-Positive-N,U-Prediction-Negative-N,Possible-Positive-N-Min,Possible-Positive-N-Max,Sensitivity-Undefined-In-Some-Assignments,Precision-Undefined-In-All-Assignments,Sensitivity-Min,Sensitivity-Max,Precision-Min,Precision-Max
+Signal,99,53,5,0,5,53,58,False,False,0.6206896551724138,0.6792452830188679,0.8,0.8
+Attribution-Validation,99,14,8,0,8,14,22,False,False,0.2727272727272727,0.42857142857142855,0.25,0.25
+Pharmacodynamics,99,4,8,0,8,4,12,False,True,0.0,0.0,NE,NE
+Treatment-Monitoring,99,6,8,0,8,6,14,False,False,0.2857142857142857,0.6666666666666666,0.3333333333333333,0.3333333333333333
+Prognostic-Association,99,14,9,1,8,14,23,False,False,0.6363636363636364,1.0,0.35,0.375
+Clinical-Utility,99,0,8,0,8,0,8,True,False,0.0,0.0,0.0,0.0

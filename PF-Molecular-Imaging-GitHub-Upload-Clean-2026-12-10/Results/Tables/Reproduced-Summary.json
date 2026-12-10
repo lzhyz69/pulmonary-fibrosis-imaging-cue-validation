@@ -1,0 +1,56 @@
+{
+  "retrieval_records": 508,
+  "retained_reference_records": 99,
+  "targeted_full_text_paired_ratings": 21,
+  "paired_ratings_changed": 5,
+  "performance": {
+    "Signal": {
+      "TP": 36,
+      "FP": 9,
+      "FN": 17,
+      "TN": 32,
+      "Precision": 0.8,
+      "Sensitivity": 0.6792452830188679
+    },
+    "Attribution-Validation": {
+      "TP": 6,
+      "FP": 18,
+      "FN": 8,
+      "TN": 59,
+      "Precision": 0.25,
+      "Sensitivity": 0.42857142857142855
+    },
+    "Pharmacodynamics": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 4,
+      "TN": 87,
+      "Precision": "NE",
+      "Sensitivity": 0.0
+    },
+    "Treatment-Monitoring": {
+      "TP": 4,
+      "FP": 8,
+      "FN": 2,
+      "TN": 77,
+      "Precision": 0.3333333333333333,
+      "Sensitivity": 0.6666666666666666
+    },
+    "Prognostic-Association": {
+      "TP": 14,
+      "FP": 25,
+      "FN": 0,
+      "TN": 51,
+      "Precision": 0.358974358974359,
+      "Sensitivity": 1.0
+    },
+    "Clinical-Utility": {
+      "TP": 0,
+      "FP": 2,
+      "FN": 0,
+      "TN": 89,
+      "Precision": 0.0,
+      "Sensitivity": "NE"
+    }
+  }
+}

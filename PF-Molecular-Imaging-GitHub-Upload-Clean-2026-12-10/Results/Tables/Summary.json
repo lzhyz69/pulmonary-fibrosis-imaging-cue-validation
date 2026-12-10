@@ -1,0 +1,36 @@
+{
+  "retained_records": 99,
+  "abstract_records": 91,
+  "abstract_original_research": 71,
+  "adjudicated_cells": 39,
+  "adjudicated_records": 28,
+  "original_disagreements_covered": 13,
+  "initial_concordant_cells_revised": 10,
+  "second_primary_disagreements": 19,
+  "second_full_text_disagreements": 7,
+  "full_text_cells": 21,
+  "full_text_records": 12,
+  "full_text_changed": [
+    "R16",
+    "R27",
+    "R35",
+    "R36",
+    "R37"
+  ],
+  "primary_U_by_field": {
+    "Design": 0,
+    "Signal": 5,
+    "Attribution-Validation": 8,
+    "Pharmacodynamics": 8,
+    "Treatment-Monitoring": 8,
+    "Prognostic-Association": 9,
+    "Clinical-Utility": 8
+  },
+  "adjudicated_primary_U": [
+    "R07",
+    "R32",
+    "R35",
+    "R36",
+    "R37"
+  ]
+}

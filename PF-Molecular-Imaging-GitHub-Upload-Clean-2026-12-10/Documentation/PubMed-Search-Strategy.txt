@@ -1,0 +1,26 @@
+Search snapshot: 2026-09-28 12:48:04 UTC
+Database: PubMed
+
+(
+  "Pulmonary Fibrosis"[Mesh] OR "Idiopathic Pulmonary Fibrosis"[Mesh]
+  OR pulmonary fibrosis[tiab] OR idiopathic pulmonary fibrosis[tiab]
+  OR fibrotic interstitial lung disease*[tiab] OR progressive pulmonary fibrosis[tiab]
+  OR lung fibrosis[tiab] OR pneumofibrosis[tiab]
+)
+AND
+(
+  "Molecular Imaging"[Mesh] OR "Positron Emission Tomography Computed Tomography"[Mesh]
+  OR "Positron-Emission Tomography"[Mesh]
+  OR "Tomography, Emission-Computed, Single-Photon"[Mesh]
+  OR molecular imaging[tiab] OR positron emission tomograph*[tiab]
+  OR PET[tiab] OR PET/CT[tiab] OR PET-MRI[tiab] OR PET/MRI[tiab] OR SPECT[tiab]
+  OR fluorodeoxyglucose[tiab] OR FDG[tiab] OR FAPI[tiab]
+  OR fibroblast activation protein[tiab] OR fibroblast activation protein inhibitor*[tiab]
+  OR DOTATATE[tiab] OR somatostatin receptor imaging[tiab]
+  OR integrin imaging[tiab] OR RGD[tiab] OR CCR2[tiab]
+  OR C-C chemokine receptor type 2[tiab] OR collagen-targeted imag*[tiab]
+  OR targeted imaging[tiab] OR radiotracer*[tiab] OR radiopharmaceutical*[tiab]
+  OR fluorescence imag*[tiab] OR optical molecular imag*[tiab]
+)
+
+The included PMID list is the frozen retrieval used for the study. A new PubMed query may return a different set as the database changes.
